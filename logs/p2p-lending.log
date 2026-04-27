@@ -1,0 +1,124 @@
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - ----------------------------------------------
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - Inisialisasi LoanService untuk pengujian baru.
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-04] MULAI: shouldRejectLoanWhenCreditScoreLow
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-04] Arrange: Borrower verified=true, creditScore=450, amount=3000
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - === Memulai proses pengajuan loan ===
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - Borrower verified: true, Credit Score: 450, Amount: 3000
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Memvalidasi status KYC borrower...
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Validasi KYC berhasil. Borrower terverifikasi.
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Memvalidasi jumlah pinjaman: 3000
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Validasi amount berhasil. Amount 3000 valid.
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - Loan berhasil dibuat dengan status awal: PENDING
+2026-04-27 08:41:40 [main] WARN  com.p2p.service.LoanService - Loan DITOLAK. Credit score 450 < threshold 600
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - === Proses loan selesai. Status akhir: REJECTED ===
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-04] Act: Loan dibuat dengan status = REJECTED
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-04] Assert: loan.getStatus() = REJECTED (REJECTED) - Sesuai ekspektasi
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-04] SELESAI: TC-04 PASSED
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - ----------------------------------------------
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - Inisialisasi LoanService untuk pengujian baru.
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-03] MULAI: shouldApproveLoanWhenCreditScoreHigh
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-03] Arrange: Borrower verified=true, creditScore=750, amount=5000
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - === Memulai proses pengajuan loan ===
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - Borrower verified: true, Credit Score: 750, Amount: 5000
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Memvalidasi status KYC borrower...
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Validasi KYC berhasil. Borrower terverifikasi.
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Memvalidasi jumlah pinjaman: 5000
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Validasi amount berhasil. Amount 5000 valid.
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - Loan berhasil dibuat dengan status awal: PENDING
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - Loan DISETUJUI. Credit score 750 >= threshold 600
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - === Proses loan selesai. Status akhir: APPROVED ===
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-03] Act: Loan berhasil dibuat dengan status = APPROVED
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-03] Assert: loan.getStatus() = APPROVED (APPROVED) - Sesuai ekspektasi
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-03] SELESAI: TC-03 PASSED
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - ----------------------------------------------
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - Inisialisasi LoanService untuk pengujian baru.
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-02] MULAI: shouldRejectLoanWhenAmountIsZeroOrNegative
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-02] Arrange: Borrower verified=true, creditScore=700
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-02] Arrange: amountZero=0, amountNegative=-500
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - === Memulai proses pengajuan loan ===
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - Borrower verified: true, Credit Score: 700, Amount: 0
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Memvalidasi status KYC borrower...
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Validasi KYC berhasil. Borrower terverifikasi.
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Memvalidasi jumlah pinjaman: 0
+2026-04-27 08:41:40 [main] ERROR com.p2p.service.LoanService - GAGAL: Jumlah pinjaman tidak valid: 0. Amount harus > 0.
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-02] Assert (amount=0): Exception dilempar - 'Amount must be greater than 0'
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - === Memulai proses pengajuan loan ===
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - Borrower verified: true, Credit Score: 700, Amount: -500
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Memvalidasi status KYC borrower...
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Validasi KYC berhasil. Borrower terverifikasi.
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Memvalidasi jumlah pinjaman: -500
+2026-04-27 08:41:40 [main] ERROR com.p2p.service.LoanService - GAGAL: Jumlah pinjaman tidak valid: -500. Amount harus > 0.
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-02] Assert (amount negatif): Exception dilempar - 'Amount must be greater than 0'
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-02] SELESAI: TC-02 PASSED
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - ----------------------------------------------
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - Inisialisasi LoanService untuk pengujian baru.
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-01] MULAI: shouldRejectLoanWhenBorrowerNotVerified
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-01] Arrange: Borrower verified=false, creditScore=700, amount=1000
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - === Memulai proses pengajuan loan ===
+2026-04-27 08:41:40 [main] INFO  com.p2p.service.LoanService - Borrower verified: false, Credit Score: 700, Amount: 1000
+2026-04-27 08:41:40 [main] DEBUG com.p2p.service.LoanService - Memvalidasi status KYC borrower...
+2026-04-27 08:41:40 [main] ERROR com.p2p.service.LoanService - GAGAL: Borrower belum terverifikasi (KYC = false). Loan ditolak.
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-01] Assert: Exception berhasil dilempar - 'Borrower not verified'
+2026-04-27 08:41:40 [main] INFO  com.p2p.LoanServiceTest - [TC-01] SELESAI: TC-01 PASSED
+2026-04-27 11:13:17 [main] INFO  com.p2p.LoanServiceTest - ----------------------------------------------
+2026-04-27 11:13:17 [main] INFO  com.p2p.LoanServiceTest - Inisialisasi LoanService untuk pengujian baru.
+2026-04-27 11:13:17 [main] INFO  com.p2p.LoanServiceTest - [TC-01] MULAI: shouldRejectLoanWhenBorrowerNotVerified
+2026-04-27 11:13:17 [main] INFO  com.p2p.LoanServiceTest - [TC-01] Arrange: Borrower verified=false, creditScore=700, amount=1000
+2026-04-27 11:13:17 [main] INFO  com.p2p.service.LoanService - === Memulai proses pengajuan loan ===
+2026-04-27 11:13:17 [main] INFO  com.p2p.service.LoanService - Borrower verified: false, Credit Score: 700, Amount: 1000
+2026-04-27 11:13:17 [main] DEBUG com.p2p.service.LoanService - Memvalidasi status KYC borrower...
+2026-04-27 11:13:17 [main] ERROR com.p2p.service.LoanService - GAGAL: Borrower belum terverifikasi (KYC = false). Loan ditolak.
+2026-04-27 11:13:17 [main] INFO  com.p2p.LoanServiceTest - [TC-01] Assert: Exception berhasil dilempar - 'Borrower not verified'
+2026-04-27 11:13:17 [main] INFO  com.p2p.LoanServiceTest - [TC-01] SELESAI: TC-01 PASSED
+2026-04-27 11:13:49 [main] INFO  com.p2p.LoanServiceTest - ----------------------------------------------
+2026-04-27 11:13:49 [main] INFO  com.p2p.LoanServiceTest - Inisialisasi LoanService untuk pengujian baru.
+2026-04-27 11:13:49 [main] INFO  com.p2p.LoanServiceTest - [TC-02] MULAI: shouldRejectLoanWhenAmountIsZeroOrNegative
+2026-04-27 11:13:49 [main] INFO  com.p2p.LoanServiceTest - [TC-02] Arrange: Borrower verified=true, creditScore=700
+2026-04-27 11:13:49 [main] INFO  com.p2p.LoanServiceTest - [TC-02] Arrange: amountZero=0, amountNegative=-500
+2026-04-27 11:13:49 [main] INFO  com.p2p.service.LoanService - === Memulai proses pengajuan loan ===
+2026-04-27 11:13:49 [main] INFO  com.p2p.service.LoanService - Borrower verified: true, Credit Score: 700, Amount: 0
+2026-04-27 11:13:49 [main] DEBUG com.p2p.service.LoanService - Memvalidasi status KYC borrower...
+2026-04-27 11:13:49 [main] DEBUG com.p2p.service.LoanService - Validasi KYC berhasil. Borrower terverifikasi.
+2026-04-27 11:13:49 [main] DEBUG com.p2p.service.LoanService - Memvalidasi jumlah pinjaman: 0
+2026-04-27 11:13:49 [main] ERROR com.p2p.service.LoanService - GAGAL: Jumlah pinjaman tidak valid: 0. Amount harus > 0.
+2026-04-27 11:13:49 [main] INFO  com.p2p.LoanServiceTest - [TC-02] Assert (amount=0): Exception dilempar - 'Amount must be greater than 0'
+2026-04-27 11:13:49 [main] INFO  com.p2p.service.LoanService - === Memulai proses pengajuan loan ===
+2026-04-27 11:13:49 [main] INFO  com.p2p.service.LoanService - Borrower verified: true, Credit Score: 700, Amount: -500
+2026-04-27 11:13:49 [main] DEBUG com.p2p.service.LoanService - Memvalidasi status KYC borrower...
+2026-04-27 11:13:49 [main] DEBUG com.p2p.service.LoanService - Validasi KYC berhasil. Borrower terverifikasi.
+2026-04-27 11:13:49 [main] DEBUG com.p2p.service.LoanService - Memvalidasi jumlah pinjaman: -500
+2026-04-27 11:13:49 [main] ERROR com.p2p.service.LoanService - GAGAL: Jumlah pinjaman tidak valid: -500. Amount harus > 0.
+2026-04-27 11:13:49 [main] INFO  com.p2p.LoanServiceTest - [TC-02] Assert (amount negatif): Exception dilempar - 'Amount must be greater than 0'
+2026-04-27 11:13:49 [main] INFO  com.p2p.LoanServiceTest - [TC-02] SELESAI: TC-02 PASSED
+2026-04-27 11:14:35 [main] INFO  com.p2p.LoanServiceTest - ----------------------------------------------
+2026-04-27 11:14:35 [main] INFO  com.p2p.LoanServiceTest - Inisialisasi LoanService untuk pengujian baru.
+2026-04-27 11:14:35 [main] INFO  com.p2p.LoanServiceTest - [TC-03] MULAI: shouldApproveLoanWhenCreditScoreHigh
+2026-04-27 11:14:35 [main] INFO  com.p2p.LoanServiceTest - [TC-03] Arrange: Borrower verified=true, creditScore=750, amount=5000
+2026-04-27 11:14:35 [main] INFO  com.p2p.service.LoanService - === Memulai proses pengajuan loan ===
+2026-04-27 11:14:35 [main] INFO  com.p2p.service.LoanService - Borrower verified: true, Credit Score: 750, Amount: 5000
+2026-04-27 11:14:35 [main] DEBUG com.p2p.service.LoanService - Memvalidasi status KYC borrower...
+2026-04-27 11:14:35 [main] DEBUG com.p2p.service.LoanService - Validasi KYC berhasil. Borrower terverifikasi.
+2026-04-27 11:14:35 [main] DEBUG com.p2p.service.LoanService - Memvalidasi jumlah pinjaman: 5000
+2026-04-27 11:14:35 [main] DEBUG com.p2p.service.LoanService - Validasi amount berhasil. Amount 5000 valid.
+2026-04-27 11:14:35 [main] INFO  com.p2p.service.LoanService - Loan berhasil dibuat dengan status awal: PENDING
+2026-04-27 11:14:35 [main] INFO  com.p2p.service.LoanService - Loan DISETUJUI. Credit score 750 >= threshold 600
+2026-04-27 11:14:35 [main] INFO  com.p2p.service.LoanService - === Proses loan selesai. Status akhir: APPROVED ===
+2026-04-27 11:14:35 [main] INFO  com.p2p.LoanServiceTest - [TC-03] Act: Loan berhasil dibuat dengan status = APPROVED
+2026-04-27 11:14:35 [main] INFO  com.p2p.LoanServiceTest - [TC-03] Assert: loan.getStatus() = APPROVED (APPROVED) - Sesuai ekspektasi
+2026-04-27 11:14:35 [main] INFO  com.p2p.LoanServiceTest - [TC-03] SELESAI: TC-03 PASSED
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - ----------------------------------------------
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - Inisialisasi LoanService untuk pengujian baru.
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - [TC-04] MULAI: shouldRejectLoanWhenCreditScoreLow
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - [TC-04] Arrange: Borrower verified=true, creditScore=450, amount=3000
+2026-04-27 11:15:13 [main] INFO  com.p2p.service.LoanService - === Memulai proses pengajuan loan ===
+2026-04-27 11:15:13 [main] INFO  com.p2p.service.LoanService - Borrower verified: true, Credit Score: 450, Amount: 3000
+2026-04-27 11:15:13 [main] DEBUG com.p2p.service.LoanService - Memvalidasi status KYC borrower...
+2026-04-27 11:15:13 [main] DEBUG com.p2p.service.LoanService - Validasi KYC berhasil. Borrower terverifikasi.
+2026-04-27 11:15:13 [main] DEBUG com.p2p.service.LoanService - Memvalidasi jumlah pinjaman: 3000
+2026-04-27 11:15:13 [main] DEBUG com.p2p.service.LoanService - Validasi amount berhasil. Amount 3000 valid.
+2026-04-27 11:15:13 [main] INFO  com.p2p.service.LoanService - Loan berhasil dibuat dengan status awal: PENDING
+2026-04-27 11:15:13 [main] WARN  com.p2p.service.LoanService - Loan DITOLAK. Credit score 450 < threshold 600
+2026-04-27 11:15:13 [main] INFO  com.p2p.service.LoanService - === Proses loan selesai. Status akhir: REJECTED ===
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - [TC-04] Act: Loan dibuat dengan status = REJECTED
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - [TC-04] Assert: loan.getStatus() = REJECTED (REJECTED) - Sesuai ekspektasi
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - [TC-04] SELESAI: TC-04 PASSED

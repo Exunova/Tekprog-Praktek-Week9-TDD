@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.p2p.LoanServiceTest" time="0.621" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Kuliah\Semester-2\Teknik-Pemrograman\Praktek\Week9\p2p-lending\target\test-classes;C:\Kuliah\Semester-2\Teknik-Pemrograman\Praktek\Week9\p2p-lending\target\classes;C:\Users\Muham\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.0\junit-jupiter-5.10.0.jar;C:\Users\Muham\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\Muham\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Muham\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\Muham\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Muham\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.0\junit-jupiter-params-5.10.0.jar;C:\Users\Muham\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\Muham\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\Muham\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\Muham\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;"/>
+    <property name="java.vm.vendor" value="OpenLogic"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://openlogic.com/"/>
+    <property name="user.timezone" value="Asia/Jakarta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ID"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\OpenLogic\jdk-17.0.18.8-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\Muham\AppData\Local\Temp\surefire4556328341955986627\surefirebooter-20260427111511783_3.jar C:\Users\Muham\AppData\Local\Temp\surefire4556328341955986627 2026-04-27T11-15-11_418-jvmRun1 surefire-20260427111511783_1tmp surefire_0-20260427111511783_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="LoanServiceTest#shouldRejectLoanWhenCreditScoreLow"/>
+    <property name="surefire.test.class.path" value="C:\Kuliah\Semester-2\Teknik-Pemrograman\Praktek\Week9\p2p-lending\target\test-classes;C:\Kuliah\Semester-2\Teknik-Pemrograman\Praktek\Week9\p2p-lending\target\classes;C:\Users\Muham\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.0\junit-jupiter-5.10.0.jar;C:\Users\Muham\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\Muham\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Muham\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\Muham\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Muham\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.0\junit-jupiter-params-5.10.0.jar;C:\Users\Muham\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\Muham\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\Muham\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\Muham\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Muham"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Program Files\OpenLogic\jdk-17.0.18.8-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Kuliah\Semester-2\Teknik-Pemrograman\Praktek\Week9\p2p-lending"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Muham\AppData\Local\Temp\surefire4556328341955986627\surefirebooter-20260427111511783_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.18+8-adhoc..jdk17u"/>
+    <property name="user.name" value="Muham"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="OpenLogic-OpenJDK"/>
+    <property name="localRepository" value="C:\Users\Muham\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://techsupport.roguewave.com/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Muham\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.18"/>
+    <property name="user.dir" value="C:\Kuliah\Semester-2\Teknik-Pemrograman\Praktek\Week9\p2p-lending"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\OpenLogic\jdk-17.0.18.8-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Users\Muham\apache-maven-3.9.6\bin;C:\Python314\Scripts\;C:\Python314\;C:\Program Files\OpenLogic\jdk-17.0.18.8-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Program Files\Tailscale\;C:\Users\Muham\AppData\Local\Microsoft\WindowsApps;C:\Users\Muham\AppData\Local\GitHubDesktop\bin;C:\Users\Muham\AppData\Roaming\npm;C:\Users\Muham\AppData\Local\Programs\Antigravity\bin;C:\Users\Muham\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Users\Muham\AppData\Roaming\Python\Python314\Scripts\;C:\Users\Muham\AppData\Local\Programs\Microsoft VS Code\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="OpenLogic"/>
+    <property name="java.vm.version" value="17.0.18+8-adhoc..jdk17u"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="shouldRejectLoanWhenCreditScoreLow" classname="com.p2p.LoanServiceTest" time="0.092">
+    <system-out><![CDATA[2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - ----------------------------------------------
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - Inisialisasi LoanService untuk pengujian baru.
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - [TC-04] MULAI: shouldRejectLoanWhenCreditScoreLow
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - [TC-04] Arrange: Borrower verified=true, creditScore=450, amount=3000
+2026-04-27 11:15:13 [main] INFO  com.p2p.service.LoanService - === Memulai proses pengajuan loan ===
+2026-04-27 11:15:13 [main] INFO  com.p2p.service.LoanService - Borrower verified: true, Credit Score: 450, Amount: 3000
+2026-04-27 11:15:13 [main] DEBUG com.p2p.service.LoanService - Memvalidasi status KYC borrower...
+2026-04-27 11:15:13 [main] DEBUG com.p2p.service.LoanService - Validasi KYC berhasil. Borrower terverifikasi.
+2026-04-27 11:15:13 [main] DEBUG com.p2p.service.LoanService - Memvalidasi jumlah pinjaman: 3000
+2026-04-27 11:15:13 [main] DEBUG com.p2p.service.LoanService - Validasi amount berhasil. Amount 3000 valid.
+2026-04-27 11:15:13 [main] INFO  com.p2p.service.LoanService - Loan berhasil dibuat dengan status awal: PENDING
+2026-04-27 11:15:13 [main] WARN  com.p2p.service.LoanService - Loan DITOLAK. Credit score 450 < threshold 600
+2026-04-27 11:15:13 [main] INFO  com.p2p.service.LoanService - === Proses loan selesai. Status akhir: REJECTED ===
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - [TC-04] Act: Loan dibuat dengan status = REJECTED
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - [TC-04] Assert: loan.getStatus() = REJECTED (REJECTED) - Sesuai ekspektasi
+2026-04-27 11:15:13 [main] INFO  com.p2p.LoanServiceTest - [TC-04] SELESAI: TC-04 PASSED
+]]></system-out>
+  </testcase>
+</testsuite>
